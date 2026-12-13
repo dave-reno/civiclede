@@ -1,0 +1,830 @@
+[
+ {
+  "name": "KCTV5",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "https://kctv5.com"
+ },
+ {
+  "name": "KMBC 9",
+  "url": "https://news.google.com/rss/search?q=site%3Akmbc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "https://kmbc.com"
+ },
+ {
+  "name": "KSHB 41",
+  "url": "https://news.google.com/rss/search?q=site%3Akshb.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "https://kshb.com"
+ },
+ {
+  "name": "FOX4 KC",
+  "url": "https://news.google.com/rss/search?q=site%3Afox4kc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "https://fox4kc.com"
+ },
+ {
+  "name": "Kansas City Star",
+  "url": "https://news.google.com/rss/search?q=site%3Akansascity.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Metro",
+  "es": false,
+  "home": "https://kansascity.com"
+ },
+ {
+  "name": "KCUR",
+  "url": "https://news.google.com/rss/search?q=site%3Akcur.org%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "https://kcur.org"
+ },
+ {
+  "name": "KMBZ",
+  "url": "https://news.google.com/rss/search?q=site%3Aaudacy.com%20%22Kansas%20City%22%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "https://audacy.com/kmbz"
+ },
+ {
+  "name": "Kansas City Business Journal",
+  "url": "https://news.google.com/rss/search?q=site%3Abizjournals.com/kansascity%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Metro",
+  "es": false,
+  "home": "https://bizjournals.com/kansascity"
+ },
+ {
+  "name": "Axios Kansas City",
+  "url": "https://news.google.com/rss/search?q=site%3Aaxios.com/local/kansas-city%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Metro",
+  "es": false,
+  "home": "https://axios.com/local/kansas-city"
+ },
+ {
+  "name": "Johnson County Post",
+  "url": "https://news.google.com/rss/search?q=site%3Ajohnsoncountypost.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Metro",
+  "es": false,
+  "home": "https://johnsoncountypost.com"
+ },
+ {
+  "name": "KCTV5 videos",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCie7RmdcnvXA1FXHRJa7WtA",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "https://www.youtube.com/channel/UCie7RmdcnvXA1FXHRJa7WtA"
+ },
+ {
+  "name": "The Beacon",
+  "url": "https://thebeaconnews.org/feed/",
+  "group": "Metro",
+  "es": false,
+  "home": "https://thebeaconnews.org"
+ },
+ {
+  "name": "Telemundo KC",
+  "url": "https://telemundokc.com/feed/",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": "https://telemundokc.com"
+ },
+ {
+  "name": "Dos Mundos",
+  "url": "https://dosmundos.com/feed/",
+  "group": "Spanish & bilingual",
+  "es": false,
+  "home": "https://dosmundos.com"
+ },
+ {
+  "name": "Univision KC",
+  "url": "https://www.univisionkansascity.com/feed/",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": "https://www.univisionkansascity.com"
+ },
+ {
+  "name": "The Pitch",
+  "url": "https://www.thepitchkc.com/feed/",
+  "group": "Community",
+  "es": false,
+  "home": "https://www.thepitchkc.com"
+ },
+ {
+  "name": "Kansas City Defender",
+  "url": "https://kansascitydefender.com/feed/",
+  "group": "Community",
+  "es": false,
+  "home": "https://kansascitydefender.com"
+ },
+ {
+  "name": "Flatland",
+  "url": "https://flatlandkc.org/feed/",
+  "group": "Community",
+  "es": false,
+  "home": "https://flatlandkc.org"
+ },
+ {
+  "name": "Northeast News",
+  "url": "https://northeastnews.net/pages/feed/",
+  "group": "Community",
+  "es": false,
+  "home": "https://northeastnews.net/pages"
+ },
+ {
+  "name": "Wyandotte Echo",
+  "url": "https://wyandotteecho.com/feed/",
+  "group": "Community",
+  "es": false,
+  "home": "https://wyandotteecho.com"
+ },
+ {
+  "name": "KC community news",
+  "url": "https://news.google.com/rss/search?q=site%3Acommunityvoiceks.com%20OR%20site%3Akansascitydefender.com%20OR%20site%3Athecallnews.net%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Community",
+  "es": false,
+  "home": "https://www.communityvoiceks.com/"
+ },
+ {
+  "name": "Platte County Landmark",
+  "url": "https://plattecountylandmark.com/feed/",
+  "group": "Community",
+  "es": false,
+  "home": "https://plattecountylandmark.com"
+ },
+ {
+  "name": "Kansas Reflector",
+  "url": "https://kansasreflector.com/feed/",
+  "group": "Region",
+  "es": false,
+  "home": "https://kansasreflector.com"
+ },
+ {
+  "name": "Missouri Independent",
+  "url": "https://missouriindependent.com/feed/",
+  "group": "Region",
+  "es": false,
+  "home": "https://missouriindependent.com"
+ },
+ {
+  "name": "KCK & Wyandotte",
+  "url": "https://news.google.com/rss/search?q=KCK%20OR%20%22Wyandotte%20County%22%20OR%20%22Kansas%20City%2C%20Kansas%22%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "KC infrastructure",
+  "url": "https://news.google.com/rss/search?q=%22Kansas%20City%22%20%28sewer%20OR%20water%20OR%20utility%20OR%20gas%20OR%20closures%20OR%20plows%20OR%20flooding%20OR%20trash%20OR%20infrastructure%20OR%20roads%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Noticias del área",
+  "url": "https://news.google.com/rss/search?q=%22Kansas%20City%22%20OR%20Wyandotte%20when%3A10d&hl=es-419&gl=US&ceid=US:es-419",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": ""
+ },
+ {
+  "name": "KC Hispanic News",
+  "url": "https://news.google.com/rss/search?q=site%3Akchispanicnews.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": "https://www.kchispanicnews.com/"
+ },
+ {
+  "name": "Communities west of KC",
+  "url": "https://news.google.com/rss/search?q=%22Bonner%20Springs%22%20OR%20%22Edwardsville%20KS%22%20OR%20%22Leavenworth%20Kansas%22%20OR%20%22Merriam%20KS%22%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Eastern metro",
+  "url": "https://news.google.com/rss/search?q=%22Independence%20MO%22%20OR%20%22Lee%E2%80%99s%20Summit%22%20OR%20%22Blue%20Springs%22%20OR%20site%3Aexaminer.net%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "National pickup",
+  "url": "https://news.google.com/rss/search?q=%28%22Kansas%20City%22%20OR%20%22Wyandotte%20County%22%20OR%20KCK%29%20%28site%3Aapnews.com%20OR%20site%3Areuters.com%20OR%20site%3Ayahoo.com%20OR%20site%3Amsn.com%20OR%20site%3Ausatoday.com%20OR%20site%3Aaol.com%20OR%20site%3Aparade.com%20OR%20site%3Apeople.com%20OR%20site%3Anewsweek.com%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "National",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Public works & utilities",
+  "url": "https://news.google.com/rss/search?q=site%3Awastedive.com%20OR%20site%3Autilitydive.com%20OR%20site%3Asmartcitiesdive.com%20OR%20site%3Awaterworld.com%20OR%20site%3Aroadsbridges.com%20OR%20site%3Aapwa.org%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Industry",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Local government",
+  "url": "https://news.google.com/rss/search?q=site%3Agoverning.com%20OR%20site%3Aicma.org%20OR%20site%3Agovtech.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Industry",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "KCUR coverage",
+  "url": "https://news.google.com/rss/search?q=site%3Akcur.org%20%28KCK%20OR%20Wyandotte%20OR%20water%20OR%20snow%20OR%20construction%20OR%20sewer%20OR%20traffic%20OR%20utility%20OR%20trash%20OR%20road%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "KSHB 41 coverage",
+  "url": "https://news.google.com/rss/search?q=site%3Akshb.com%20%28KCK%20OR%20Wyandotte%20OR%20water%20OR%20snow%20OR%20construction%20OR%20sewer%20OR%20traffic%20OR%20utility%20OR%20trash%20OR%20road%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "KMBC 9 coverage",
+  "url": "https://news.google.com/rss/search?q=site%3Akmbc.com%20%28KCK%20OR%20Wyandotte%20OR%20water%20OR%20snow%20OR%20construction%20OR%20sewer%20OR%20traffic%20OR%20utility%20OR%20trash%20OR%20road%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "FOX4 KC coverage",
+  "url": "https://news.google.com/rss/search?q=site%3Afox4kc.com%20%28KCK%20OR%20Wyandotte%20OR%20water%20OR%20snow%20OR%20construction%20OR%20sewer%20OR%20traffic%20OR%20utility%20OR%20trash%20OR%20road%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "The Beacon coverage",
+  "url": "https://news.google.com/rss/search?q=site%3Athebeaconnews.org%20%28KCK%20OR%20Wyandotte%20OR%20water%20OR%20snow%20OR%20construction%20OR%20sewer%20OR%20traffic%20OR%20utility%20OR%20trash%20OR%20road%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "KCTV5 public works",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com%20%28KCK%20OR%20Wyandotte%20OR%20water%20OR%20snow%20OR%20sewer%20OR%20traffic%20OR%20trash%20OR%20road%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "National infrastructure pickup",
+  "url": "https://news.google.com/rss/search?q=%28%22Kansas%20City%22%20OR%20%22Wyandotte%20County%22%20OR%20KCK%29%20%28sewer%20OR%20%22water%20main%22%20OR%20%22road%20closure%22%20OR%20%22trash%20collection%22%20OR%20%22gas%20leak%22%20OR%20infrastructure%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "National",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Univision KC search",
+  "url": "https://news.google.com/rss/search?q=site%3Aunivisionkansascity.com%20%22Kansas%20City%22%20when%3A10d&hl=es-419&gl=US&ceid=US:es-419",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": "https://www.univisionkansascity.com/noticias-locales/"
+ },
+ {
+  "name": "University & city news",
+  "url": "https://news.google.com/rss/search?q=site%3Athepitchkc.com%20OR%20site%3Aflatlandkc.org%20OR%20site%3Akckcc.edu%20OR%20site%3Awycokck.org%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Community",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "The Beacon • Wyandotte",
+  "url": "https://news.google.com/rss/search?q=site%3Athebeaconnews.org%20Wyandotte%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Telemundo KC • transporte",
+  "url": "https://news.google.com/rss/search?q=site%3Atelemundokc.com%20%28Kansas%20OR%20obras%20OR%20calles%20OR%20cierre%29%20when%3A10d&hl=es-419&gl=US&ceid=US:es-419",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": ""
+ },
+ {
+  "name": "Metro utilities",
+  "url": "https://news.google.com/rss/search?q=%28KCK%20OR%20%22Kansas%20City%22%29%20%28%22water%20main%22%20OR%20%22natural%20gas%22%20OR%20BPU%20OR%20%22gas%20leak%22%20OR%20%22rate%20increase%22%20OR%20%22power%20outage%22%20OR%20%22Kansas%20Gas%20Service%22%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "KC roads & construction",
+  "url": "https://news.google.com/rss/search?q=%22Kansas%20City%22%20%28I-670%20OR%20I-70%20OR%20%22road%20closures%22%20OR%20%22snow%20plows%22%20OR%20%22snowplow%22%20OR%20%22construction%20project%22%29%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "The Beacon archives",
+  "url": "https://news.google.com/rss/search?q=site%3Athebeaconnews.org%20%28Wyandotte%20OR%20KCK%20OR%20plows%29%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Metro transportation",
+  "url": "https://news.google.com/rss/search?q=%28site%3Akmbc.com%20OR%20site%3Akctv5.com%20OR%20site%3Akshb.com%29%20%22I-670%22%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Noticias de transporte",
+  "url": "https://news.google.com/rss/search?q=site%3Atelemundokc.com%20%28I-670%20OR%20transporte%20OR%20tr%C3%A1fico%20OR%20carreteras%29%20when%3A30d&hl=es-419&gl=US&ceid=US:es-419",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": ""
+ },
+ {
+  "name": "KCK services",
+  "url": "https://news.google.com/rss/search?q=%28site%3Akmbc.com%20OR%20site%3Akctv5.com%20OR%20site%3Akshb.com%29%20%28manhole%20OR%20sewer%20OR%20sewage%20OR%20%22water%20main%22%20OR%20snowplows%20OR%20%22trash%20pickup%22%29%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "National features",
+  "url": "https://news.google.com/rss/search?q=%28site%3Aaol.com%20OR%20site%3Aparade.com%20OR%20site%3Apeople.com%20OR%20site%3Anewsweek.com%29%20%28%22Kansas%20City%22%20OR%20Kansas%20OR%20KCK%29%20%28rescue%20OR%20rescued%20OR%20storm%20OR%20sewer%20OR%20potholes%20OR%20flooding%20OR%20infrastructure%20OR%20manhole%29%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+  "group": "National",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Telemundo KC • page 2",
+  "url": "https://telemundokc.com/feed/?paged=2",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": "https://telemundokc.com"
+ },
+ {
+  "name": "The Beacon • page 2",
+  "url": "https://thebeaconnews.org/feed/?paged=2",
+  "group": "Community",
+  "es": false,
+  "home": "https://thebeaconnews.org"
+ },
+ {
+  "name": "Telemundo KC • page 3",
+  "url": "https://telemundokc.com/feed/?paged=3",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": "https://telemundokc.com"
+ },
+ {
+  "name": "KSHB streets & water",
+  "url": "https://news.google.com/rss/search?q=site%3Akshb.com%20%28%22water%20main%22%20OR%20%22road%20closure%22%20OR%20flooding%20OR%20utility%20OR%20sewer%20OR%20%22public%20works%22%29%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "Telemundo KC • page 4",
+  "url": "https://telemundokc.com/feed/?paged=4",
+  "group": "Spanish & bilingual",
+  "es": true,
+  "home": "https://telemundokc.com"
+ },
+ {
+  "name": "National community stories",
+  "url": "https://news.google.com/rss/search?q=%28site%3Aparade.com%20OR%20site%3Apeople.com%20OR%20site%3Anewsweek.com%29%20%28Kansas%20OR%20Missouri%20OR%20%22Kansas%20City%22%29%20%28dog%20OR%20rescue%20OR%20sewer%20OR%20community%20OR%20adoption%29%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+  "group": "National",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "KMBC communities",
+  "url": "https://news.google.com/rss/search?q=site%3Akmbc.com%20%28KCK%20OR%20Wyandotte%20OR%20adoption%20OR%20%22public%20works%22%29%20when%3A30d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Search",
+  "es": false,
+  "home": ""
+ },
+ {
+  "name": "KCTV5 • 0–2 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kctv5.com",
+  "window": [
+   0,
+   2
+  ],
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 2–4 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kctv5.com",
+  "window": [
+   2,
+   4
+  ],
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 4–6 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kctv5.com",
+  "window": [
+   4,
+   6
+  ],
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 6–8 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kctv5.com",
+  "window": [
+   6,
+   8
+  ],
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 8–10 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kctv5.com",
+  "window": [
+   8,
+   10
+  ],
+  "local": true
+ },
+ {
+  "name": "KMBC 9 • 0–2 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akmbc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kmbc.com",
+  "window": [
+   0,
+   2
+  ],
+  "local": true
+ },
+ {
+  "name": "KMBC 9 • 2–4 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akmbc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kmbc.com",
+  "window": [
+   2,
+   4
+  ],
+  "local": true
+ },
+ {
+  "name": "KMBC 9 • 4–6 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akmbc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kmbc.com",
+  "window": [
+   4,
+   6
+  ],
+  "local": true
+ },
+ {
+  "name": "KMBC 9 • 6–8 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akmbc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kmbc.com",
+  "window": [
+   6,
+   8
+  ],
+  "local": true
+ },
+ {
+  "name": "KMBC 9 • 8–10 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akmbc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kmbc.com",
+  "window": [
+   8,
+   10
+  ],
+  "local": true
+ },
+ {
+  "name": "KSHB 41 • 0–3 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akshb.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kshb.com",
+  "window": [
+   0,
+   3
+  ],
+  "local": true
+ },
+ {
+  "name": "KSHB 41 • 3–6 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akshb.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kshb.com",
+  "window": [
+   3,
+   6
+  ],
+  "local": true
+ },
+ {
+  "name": "KSHB 41 • 6–9 days",
+  "url": "https://news.google.com/rss/search?q=site%3Akshb.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.kshb.com",
+  "window": [
+   6,
+   9
+  ],
+  "local": true
+ },
+ {
+  "name": "FOX4 KC • 0–3 days",
+  "url": "https://news.google.com/rss/search?q=site%3Afox4kc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.fox4kc.com",
+  "window": [
+   0,
+   3
+  ],
+  "local": true
+ },
+ {
+  "name": "FOX4 KC • 3–6 days",
+  "url": "https://news.google.com/rss/search?q=site%3Afox4kc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.fox4kc.com",
+  "window": [
+   3,
+   6
+  ],
+  "local": true
+ },
+ {
+  "name": "FOX4 KC • 6–9 days",
+  "url": "https://news.google.com/rss/search?q=site%3Afox4kc.com%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "https://www.fox4kc.com",
+  "window": [
+   6,
+   9
+  ],
+  "local": true
+ },
+ {
+  "name": "KCTV5 Kansas City",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com%20%22Kansas%20City%22%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "",
+  "local": true
+ },
+ {
+  "name": "KMBC 9 Kansas City",
+  "url": "https://news.google.com/rss/search?q=site%3Akmbc.com%20%22Kansas%20City%22%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "",
+  "local": true
+ },
+ {
+  "name": "KSHB 41 Kansas City",
+  "url": "https://news.google.com/rss/search?q=site%3Akshb.com%20%22Kansas%20City%22%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "",
+  "local": true
+ },
+ {
+  "name": "FOX4 KC Kansas City",
+  "url": "https://news.google.com/rss/search?q=site%3Afox4kc.com%20%22Kansas%20City%22%20when%3A10d&hl=en-US&gl=US&ceid=US:en",
+  "group": "Local TV & radio",
+  "es": false,
+  "home": "",
+  "local": true
+ },
+ {
+  "name": "KCTV5 • today",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 0,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • yesterday",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 1,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 2 days ago",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 2,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 3 days ago",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 3,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 4 days ago",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 4,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 5 days ago",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 5,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 6 days ago",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 6,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 7 days ago",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 7,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 8 days ago",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 8,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 9 days ago",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 9,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • 10 days ago",
+  "url": "https://news.google.com/rss/search?q=site%3Akctv5.com/DATE_PATH/%20when%3A15d&hl=en-US&gl=US&ceid=US:en",
+  "group": "TV backfill",
+  "es": false,
+  "home": "",
+  "day": 10,
+  "local": true
+ },
+ {
+  "name": "KCTV5 • latest",
+  "publisher": "KCTV5",
+  "group": "Station RSS",
+  "home": "https://kctv5.com",
+  "url": "https://www.kctv5.com/arc/outboundfeeds/rss/?outputType=xml&size=100",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "KCTV5 • page 2",
+  "publisher": "KCTV5",
+  "group": "Station RSS",
+  "home": "https://kctv5.com",
+  "url": "https://www.kctv5.com/arc/outboundfeeds/rss/?outputType=xml&size=100&from=100",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "KCTV5 • page 3",
+  "publisher": "KCTV5",
+  "group": "Station RSS",
+  "home": "https://kctv5.com",
+  "url": "https://www.kctv5.com/arc/outboundfeeds/rss/?outputType=xml&size=100&from=200",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "KCTV5 • page 4",
+  "publisher": "KCTV5",
+  "group": "Station RSS",
+  "home": "https://kctv5.com",
+  "url": "https://www.kctv5.com/arc/outboundfeeds/rss/?outputType=xml&size=100&from=300",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "KCTV5 • page 5",
+  "publisher": "KCTV5",
+  "group": "Station RSS",
+  "home": "https://kctv5.com",
+  "url": "https://www.kctv5.com/arc/outboundfeeds/rss/?outputType=xml&size=100&from=400",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "KCTV5 • page 6",
+  "publisher": "KCTV5",
+  "group": "Station RSS",
+  "home": "https://kctv5.com",
+  "url": "https://www.kctv5.com/arc/outboundfeeds/rss/?outputType=xml&size=100&from=500",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "KMBC 9 • top stories",
+  "publisher": "KMBC 9",
+  "group": "Station RSS",
+  "home": "https://kmbc.com",
+  "url": "https://www.kmbc.com/topstories-rss",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "KMBC 9 • local",
+  "publisher": "KMBC 9",
+  "group": "Station RSS",
+  "home": "https://kmbc.com",
+  "url": "https://www.kmbc.com/local-news-rss",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "KSHB 41 • local",
+  "publisher": "KSHB 41",
+  "group": "Station RSS",
+  "home": "https://kshb.com",
+  "url": "https://www.kshb.com/news/local-news.rss",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "FOX4 KC • news",
+  "publisher": "FOX4 KC",
+  "group": "Station RSS",
+  "home": "https://fox4kc.com",
+  "url": "https://fox4kc.com/news/feed/",
+  "local": true,
+  "primary": true
+ },
+ {
+  "name": "KSHB 41 • news",
+  "publisher": "KSHB 41",
+  "group": "Station RSS",
+  "home": "https://kshb.com",
+  "url": "https://www.kshb.com/news.rss",
+  "local": true,
+  "primary": true
+ }
+]

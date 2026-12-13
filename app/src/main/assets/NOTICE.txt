@@ -1,0 +1,8 @@
+CivicLede 1.6
+VADER lexical values adapted for the English feature table. See VADER-LICENSE.txt.
+Spanish Dictionary of Affect in Language (SDAL) © Departamento de Computación, FCEyN, UBA.
+Agustín Gravano and Matías Dell’ Amerlina Ríos. Spanish DAL, 2014.
+https://github.com/abcsds/sdal
+The separate sdal.js word table normalizes and rescales pleasantness ratings and excludes weak terms. This adapted table is available under CC BY-SA 3.0. See SDAL-LICENSE.txt and https://creativecommons.org/licenses/by-sa/3.0/.
+SemEval-2007 Affective Text by Carlo Strapparava and Rada Mihalcea was used to develop and evaluate the classifier.
+The grouping vectors use MAD-TSC training text. See MAD-TSC-LICENSE.txt. Font terms are in OFL.txt.

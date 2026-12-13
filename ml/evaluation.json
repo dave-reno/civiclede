@@ -1,0 +1,37 @@
+{
+  "trial": 250,
+  "supplemental": 144,
+  "test": 1000,
+  "accuracy": 0.639,
+  "macro_f1": 0.5276,
+  "labels": [
+    "Negative",
+    "Neutral",
+    "Positive",
+    "Mixed",
+    "Undetermined"
+  ],
+  "confusion": [
+    [
+      107,
+      147,
+      1,
+      0,
+      0
+    ],
+    [
+      59,
+      491,
+      40,
+      0,
+      0
+    ],
+    [
+      5,
+      109,
+      41,
+      0,
+      0
+    ]
+  ]
+}

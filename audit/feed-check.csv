@@ -1,0 +1,101 @@
+route,method,parsed,within_10_days,newest_utc,status
+KCTV5,Google News,100,100,2026-12-12T10:05:58Z,Items
+KMBC 9,Google News,100,100,2026-12-12T12:28:00Z,Items
+KSHB 41,Google News,100,100,2026-12-12T16:41:52Z,Items
+FOX4 KC,Google News,100,94,2026-12-12T04:18:15Z,Items
+Kansas City Star,Google News,100,100,2026-12-12T14:43:31Z,Items
+KCUR,Google News,62,60,2026-12-12T12:33:34Z,Items
+KMBZ,Google News,100,96,2026-12-12T15:00:00Z,Items
+Kansas City Business Journal,Google News,80,73,2026-12-11T23:20:34Z,Items
+Axios Kansas City,Google News,21,19,2026-12-11T12:50:02Z,Items
+Johnson County Post,Google News,69,69,2026-12-12T16:00:20Z,Items
+KCTV5 videos,YouTube,15,15,2026-12-12T15:09:37Z,Items
+The Beacon,RSS,10,10,2026-12-11T12:00:00Z,Items
+Telemundo KC,RSS,10,10,2026-12-12T01:20:46Z,Items
+Dos Mundos,RSS,10,10,2026-12-10T19:44:51Z,Items
+Univision KC,RSS,0,0,,Unavailable
+The Pitch,RSS,10,10,2026-12-11T18:50:56Z,Items
+Kansas City Defender,RSS,9,1,2026-12-10T17:41:44Z,Items
+Flatland,RSS,5,2,2026-12-09T12:00:00Z,Items
+Northeast News,RSS,10,10,2026-12-09T18:27:37Z,Items
+Wyandotte Echo,RSS,10,2,2026-12-10T21:36:44Z,Items
+KC community news,Google News,42,38,2026-12-12T00:04:02Z,Items
+Platte County Landmark,RSS,20,17,2026-12-12T02:06:00Z,Items
+Kansas Reflector,RSS,100,56,2026-12-12T14:00:39Z,Items
+Missouri Independent,RSS,100,58,2026-12-12T11:45:56Z,Items
+KCK & Wyandotte,Google News,99,98,2026-12-12T11:00:00Z,Items
+KC infrastructure,Google News,47,47,2026-12-12T13:53:09Z,Items
+Noticias del área,Google News,100,99,2026-12-12T17:00:00Z,Items
+KC Hispanic News,Google News,1,0,2018-07-04T03:26:52Z,Stale
+Communities west of KC,Google News,49,49,2026-12-12T15:34:47Z,Items
+Eastern metro,Google News,5,5,2026-12-10T23:13:36Z,Items
+National pickup,Google News,100,44,2026-12-12T13:53:09Z,Items
+Public works & utilities,Google News,100,85,2026-12-12T03:34:08Z,Items
+Local government,Google News,100,97,2026-12-12T00:15:56Z,Items
+KCUR coverage,Google News,22,20,2026-12-12T10:09:17Z,Items
+KSHB 41 coverage,Google News,100,96,2026-12-12T02:43:00Z,Items
+KMBC 9 coverage,Google News,100,100,2026-12-12T03:17:00Z,Items
+FOX4 KC coverage,Google News,100,100,2026-12-12T14:42:50Z,Items
+The Beacon coverage,Google News,13,13,2026-12-11T12:00:00Z,Items
+KCTV5 public works,Google News,100,98,2026-12-12T14:26:00Z,Items
+National infrastructure pickup,Google News,27,26,2026-12-12T11:00:00Z,Items
+Univision KC search,Google News,0,0,,Empty
+University & city news,Google News,61,42,2026-12-12T12:53:53Z,Items
+The Beacon • Wyandotte,Google News,8,8,2026-12-11T12:00:00Z,Items
+Telemundo KC • transporte,Google News,18,13,2026-12-12T01:24:38Z,Items
+Metro utilities,Google News,21,21,2026-12-12T15:42:00Z,Items
+KC roads & construction,Google News,53,53,2026-12-12T09:53:02Z,Items
+The Beacon archives,Google News,23,9,2026-12-11T12:00:00Z,Items
+Metro transportation,Google News,100,33,2026-12-12T00:27:00Z,Items
+Noticias de transporte,Google News,6,3,2026-12-12T01:24:38Z,Items
+KCK services,Google News,43,24,2026-12-12T00:17:00Z,Items
+National features,Google News,100,15,2026-12-10T22:58:12Z,Items
+Telemundo KC • page 2,RSS,10,10,2026-12-10T01:50:42Z,Items
+The Beacon • page 2,RSS,10,5,2026-12-04T19:37:57Z,Items
+Telemundo KC • page 3,RSS,10,10,2026-12-08T01:53:14Z,Items
+KSHB streets & water,Google News,23,10,2026-12-11T22:09:00Z,Items
+Telemundo KC • page 4,RSS,10,9,2026-12-04T07:10:16Z,Items
+National community stories,Google News,100,94,2026-12-12T15:59:00Z,Items
+KMBC communities,Google News,31,11,2026-12-11T04:19:00Z,Items
+KCTV5 • 0–2 days,Google News,100,100,2026-12-12T14:26:00Z,Items
+KCTV5 • 2–4 days,Google News,100,100,2026-12-11T06:30:00Z,Items
+KCTV5 • 4–6 days,Google News,100,100,2026-12-09T07:27:00Z,Items
+KCTV5 • 6–8 days,Google News,100,100,2026-12-07T06:54:00Z,Items
+KCTV5 • 8–10 days,Google News,100,89,2026-12-05T07:41:00Z,Items
+KMBC 9 • 0–2 days,Google News,100,100,2026-12-12T17:14:00Z,Items
+KMBC 9 • 2–4 days,Google News,100,100,2026-12-11T04:40:00Z,Items
+KMBC 9 • 4–6 days,Google News,100,100,2026-12-09T04:51:00Z,Items
+KMBC 9 • 6–8 days,Google News,65,65,2026-12-07T05:10:00Z,Items
+KMBC 9 • 8–10 days,Google News,43,37,2026-12-05T04:35:00Z,Items
+KSHB 41 • 0–3 days,Google News,100,100,2026-12-12T16:41:52Z,Items
+KSHB 41 • 3–6 days,Google News,100,100,2026-12-10T03:58:00Z,Items
+KSHB 41 • 6–9 days,Google News,28,24,2026-12-07T05:26:57Z,Items
+FOX4 KC • 0–3 days,Google News,100,100,2026-12-12T12:07:02Z,Items
+FOX4 KC • 3–6 days,Google News,100,93,2026-12-10T04:27:29Z,Items
+FOX4 KC • 6–9 days,Google News,100,95,2026-12-07T04:18:34Z,Items
+KCTV5 Kansas City,Google News,100,100,2026-12-12T01:08:00Z,Items
+KMBC 9 Kansas City,Google News,100,99,2026-12-12T15:56:00Z,Items
+KSHB 41 Kansas City,Google News,100,100,2026-12-12T16:41:52Z,Items
+FOX4 KC Kansas City,Google News,100,99,2026-12-12T13:53:09Z,Items
+KCTV5 • today,Google News,25,25,2026-12-12T17:20:00Z,Items
+KCTV5 • yesterday,Google News,77,77,2026-12-11T23:57:00Z,Items
+KCTV5 • 2 days ago,Google News,92,92,2026-12-10T23:45:00Z,Items
+KCTV5 • 3 days ago,Google News,82,82,2026-12-09T23:43:00Z,Items
+KCTV5 • 4 days ago,Google News,78,78,2026-12-08T23:49:00Z,Items
+KCTV5 • 5 days ago,Google News,71,71,2026-12-07T23:59:00Z,Items
+KCTV5 • 6 days ago,Google News,25,25,2026-12-06T23:40:00Z,Items
+KCTV5 • 7 days ago,Google News,34,34,2026-12-05T23:40:00Z,Items
+KCTV5 • 8 days ago,Google News,51,51,2026-12-04T23:58:00Z,Items
+KCTV5 • 9 days ago,Google News,31,31,2026-12-03T22:33:00Z,Items
+KCTV5 • 10 days ago,Google News,23,6,2026-12-02T23:25:00Z,Items
+KCTV5 • latest,RSS,100,100,2026-12-12T20:53:46Z,Items
+KCTV5 • page 2,RSS,100,100,2026-12-10T21:41:43Z,Items
+KCTV5 • page 3,RSS,100,100,2026-12-09T04:47:30Z,Items
+KCTV5 • page 4,RSS,100,100,2026-12-07T20:37:22Z,Items
+KCTV5 • page 5,RSS,100,100,2026-12-04T22:26:27Z,Items
+KCTV5 • page 6,RSS,100,44,2026-12-03T15:35:34Z,Items
+KMBC 9 • top stories,RSS,20,20,2026-12-12T20:41:00Z,Items
+KMBC 9 • local,RSS,20,20,2026-12-12T16:17:00Z,Items
+KSHB 41 • local,RSS,50,50,2026-12-12T04:43:35Z,Items
+FOX4 KC • news,RSS,20,20,2026-12-12T20:54:03Z,Items
+KSHB 41 • news,RSS,30,30,2026-12-12T19:54:31Z,Items
